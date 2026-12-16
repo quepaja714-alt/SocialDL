@@ -3,7 +3,7 @@ name: Build APK
 
 on:
   push:
-    branches: [main]
+    branches: [main, v0.2-preview]
   workflow_dispatch:
 
 jobs:
