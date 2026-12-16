@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android { namespace 'org.socialdl.app'; compileSdk 35
+ defaultConfig { applicationId 'org.socialdl.app'; minSdk 24; targetSdk 32; versionCode 1; versionName '0.1' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ packaging { jniLibs { useLegacyPackaging = true } }
+}
+dependencies { implementation 'com.github.yausername.youtubedl-android:library:0.17.4'; implementation 'com.github.yausername.youtubedl-android:ffmpeg:0.17.4' }
